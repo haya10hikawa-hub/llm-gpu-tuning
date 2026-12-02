@@ -1,0 +1,3 @@
+date,config,slots_total,servers,window_start,window_end,items_done,items_per_min,gpu_util_pct,notes
+2026-12-02,1 server x 4 slots,4,1,22:36,23:03,278,10.3,22-91,json_schema sampling; each item = 4 samples of ~200 tok + readouts
+2026-12-02,3 servers x 2 slots,6,3,23:03,23:30,207,7.5,100,same job resumed; three servers each at 100% main-thread CPU

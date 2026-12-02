@@ -1,0 +1,6 @@
+date,gpu,model,llama_cpp,slots,servers,constraint,thinking,per_stream_tps,aggregate_tps,gpu_util_pct,server_main_thread_cpu_pct,n,notes
+2026-12-01,L40S g6e.xlarge,gemma-4-12b-it-qat-q4_0,b1b770d90,1,1,gbnf,off,71.2,71.2,,,6,median decode of expression generations (~96 tok); ctx/slot 16384
+2026-12-01,L40S g6e.xlarge,gemma-4-12b-it-qat-q4_0,b1b770d90,1,1,none,off,,,,,2,prefill 2822 t/s median on prompts >=1000 tok
+2026-12-02,L40S g6e.xlarge,gemma-4-12b-it-qat-q4_0,b1b770d90,4,1,none,on,56.3,225.4,90-92,100,1,30 s window of n_decoded deltas; ctx/slot 73728; ~4.5k tok into generation
+2026-12-02,L40S g6e.xlarge,gemma-4-12b-it-qat-q4_0,b1b770d90,18,1,none,on,20.4,367.6,83,94,1,30 s window of n_decoded deltas; ctx/slot 73728
+2026-12-02,L40S g6e.xlarge,gemma-4-12b-it-qat-q4_0,b1b770d90,4,1,json_schema,off,40.5,,22-91,100,343,median per-request decode; 1.8k s decode vs 0.16k s prefill in the same window
