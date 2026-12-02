@@ -12,7 +12,8 @@ GPU × LLM モデルの組み合わせごとに、**何が効いて何が効か�
 | | [K2-Horizon-7B](gfx906-radeon-vii/k2-horizon-7b/) | **Only:** prefill **628.5 t/s** / decode **76.6 t/s**（Q4_K_M、単発）<br>**MTP:** — | — |
 | | [MiMo-V2.6-Distill-Qwen-9B](gfx906-radeon-vii/mimo-v2.6-distill-qwen-9b/) | **Only:** prefill **743.66 t/s**（Q8_0、単発最大）/ decode **74.61 t/s**（Q5_K_M、単発最大）<br>**MTP:** — | — |
 | | [Bonsai 2 27B](gfx906-radeon-vii/bonsai-2-27b/) | **Only:** prefill 59.6 → **284 t/s** / decode 8.74 → **約 59 t/s**<br>**MTP:** decode **約 72 t/s**（draft 2） | [`gfx906-radeon-vii/bonsai-2-27b/patches/`](gfx906-radeon-vii/bonsai-2-27b/patches/) / [`toolcall-optional-newlines.patch`](gfx906-radeon-vii/patches/toolcall-optional-newlines.patch) |
-
+| [nvidia-l40s](nvidia-l40s/) | [Gemma 4 12B QAT](nvidia-l40s/gemma-4-12b/) | **Only:** prefill **約 2,800 t/s** / decode **71 t/s**（1本）、18並列で合計 **368 t/s**<br>**MTP:** — （MTP層なし） | — |
+| [apple-m5-pro](apple-m5-pro/) | [Gemma 4 12B QAT](apple-m5-pro/gemma-4-12b/) | **Only:** decode **32.5 t/s**（思考）<br>**ngram-cache 先読み:** 思考 **約 39 t/s**、書き写し 33 → **約 53 t/s**（出力一致） | — |
 
 ## 構成
 

@@ -1,0 +1,15 @@
+date,device,model,llama_cpp,spec_type,task,item,completion_tokens,tps,draft_generated,draft_accepted,output_sha256_12,n
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,none,copy-quotes,discount_tax/json,85,33.2,,,486b85b8691f,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-cache,copy-quotes,discount_tax/json,85,54.6,,,486b85b8691f,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,none,copy-quotes,expected_wait/json,37,32.5,,,d03cd9d4ea12,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-cache,copy-quotes,expected_wait/json,37,51.8,,,d03cd9d4ea12,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,none,thinking,discount_tax/json,1200,32.5,,,87e41bdb6973,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-cache,thinking,discount_tax/json,1200,38.7,,,87e41bdb6973,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,none,thinking,expected_wait/json,667,32.6,,,b20047a9f98b,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-cache,thinking,expected_wait/json,667,39.8,,,b20047a9f98b,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-mod,copy-quotes,discount_tax/plain,88,31.1,64,1,,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-mod,thinking,discount_tax/plain,1500,33.3,704,52,,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-simple,copy-quotes,discount_tax/plain,88,40.2,96,24,,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-simple,thinking,discount_tax/plain,1500,34.9,1143,195,,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-cache,copy-quotes,discount_tax/plain,88,42.1,104,43,,1
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,b1b770d90,ngram-cache,thinking,discount_tax/plain,1500,44.7,2587,780,,1

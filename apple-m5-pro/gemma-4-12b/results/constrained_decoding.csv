@@ -1,0 +1,5 @@
+date,device,model,constraint,slots,per_stream_tps,aggregate_tps,n,notes
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,json_schema,1,8.1,8.1,1,200 tok; same server and prompt as the free rows
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,json_schema,4,7.9,25.5,4,
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,none,1,14.6,14.6,1,
+2026-12-02,Apple M5 Pro 64GB,gemma-4-12b-it-qat-q4_0,none,4,10.7,33.3,4,
